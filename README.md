@@ -7,6 +7,7 @@
   <a href="https://github.com/TechnikWeber/advanced-radio-player/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/TechnikWeber/advanced-radio-player?style=flat&color=yellow"></a>
   <img alt="Platform: KDE Plasma 6" src="https://img.shields.io/badge/platform-KDE%20Plasma%206-blue">
   <a href="LICENSE"><img alt="License: GPL-2.0-or-later" src="https://img.shields.io/badge/license-GPL--2.0--or--later-green"></a>
+  <a href="https://discord.gg/M7bQbTjmQw"><img alt="Join TechnikWeber on Discord" src="https://img.shields.io/badge/Discord-TechnikWeber-5865F2?logo=discord&amp;logoColor=white"></a>
 </p>
 
 <p>
